@@ -12,6 +12,8 @@ import padmasanasingleborder from "../../public/padmasanasingleborder.png"
 import padmasanadoubleborder from "../../public/padmasanadoubleborder.png"
 import darbar from "../../public/darbar.png"
 import maduvanagittistyle from "../../public/maduvanagittistyle.png"
+import sareerolling from "../../public/sareerolling.png"
+import mobilenumerology from "../../public/mobilenumerology.png"
 import {
   Sparkles,
   Layers3,
@@ -120,7 +122,7 @@ const services: Service[] = [
       "Keep your sarees neat, organised and easy to store with our careful saree rolling service. Enjoy a beautiful traditional presentation.",
     icon: ScrollText,
     tag: "Neat Organisation",
-    image: "/services/saree-rolling.jpg",
+    image: sareerolling,
   },
   {
     number: "06",
@@ -129,7 +131,7 @@ const services: Service[] = [
       "Get personalised mobile number numerology guidance and name analysis. Assistance with selecting a mobile number or refining a name based on numerology preferences.",
     icon: Smartphone,
     tag: "Personalised Guidance",
-    image: "/services/numerology.jpg",
+    image:mobilenumerology,
   },
 ];
 
@@ -202,14 +204,14 @@ const Services = () => {
         </div>
 
         {/* Services Grid */}
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
           {visibleServices.map((service) => {
             const Icon = service.icon;
 
             return (
               <article
                 key={service.number}
-                className={`group relative flex flex-col overflow-hidden rounded-2xl border bg-[#fffdf9] shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl ${
+                className={`group relative flex flex-col overflow-hidden rounded-2xl border bg-[#fffdf9] shadow-lg transition-all duration-300 hover:-translate-y-2 hover:shadow-xl ${
                   service.special
                     ? "border-[#bd9461] ring-1 ring-[#bd9461]/30"
                     : "border-[#e5d2b8]"
