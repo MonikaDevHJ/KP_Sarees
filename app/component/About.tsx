@@ -83,12 +83,14 @@ const LandingPage = () => {
           </div>
 
           {/* RIGHT CONTENT */}
-       
+
+          {/* RIGHT CONTENT */}
+         
 {/* RIGHT CONTENT */}
 <div className="flex flex-col items-start pt-4 lg:pt-0">
 
   {/* Premium Badge */}
-  <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#d8b98f] bg-[#f5e8d6] px-4 py-2">
+  <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#d8b98f] bg-[#f5e8d6] px-4 py-2">
     <span className="text-[#9a612e]">✦</span>
     <p className="text-xs font-extrabold uppercase tracking-[2px] text-[#593322]">
       Welcome to KP Sarees
@@ -97,10 +99,13 @@ const LandingPage = () => {
   </div>
 
   {/* Main Heading */}
-  <h2 className="font-serif text-4xl font-extrabold leading-[1.15] text-[#382015] sm:text-5xl lg:text-[56px]">
-    Elegance Begins
+  <h2 className="font-serif text-4xl font-bold leading-[1.15] tracking-tight text-[#382015] sm:text-5xl lg:text-[56px]">
+    Your Saree,
     <span className="mt-2 block italic text-[#995323]">
-      With Perfect Pleats.
+      Our Art of Pleating.
+    </span>
+    <span className="mt-2 block text-[#382015]">
+      Perfectly Beautiful.
     </span>
   </h2>
 
@@ -112,38 +117,57 @@ const LandingPage = () => {
   </div>
 
   {/* Description */}
-  <p className="max-w-xl text-[15px] font-medium leading-8 text-[#39271e] sm:text-base">
-    Discover the beauty of perfectly pre-pleated sarees with{" "}
-    <span className="font-extrabold text-[#85472e]">KP Sarees.</span>
-    {" "}From special celebrations to unforgettable occasions,
-    enjoy effortless draping with elegance, comfort and confidence.
-  </p>
+  <div className="max-w-xl space-y-3">
+
+    <p className="text-[15px] font-medium leading-8 text-[#39271e] sm:text-base">
+      Experience the beauty of perfectly pre-pleated sarees with{" "}
+      <span className="font-extrabold text-[#85472e]">
+        KP Sarees.
+      </span>
+      Every pleat is arranged with care to give your saree a
+      graceful and elegant look.
+    </p>
+
+    <p className="text-[15px] font-medium leading-8 text-[#39271e] sm:text-base">
+      From weddings to special celebrations, enjoy effortless
+      saree styling and feel confident in every moment.
+    </p>
+
+  </div>
 
   {/* Feature Highlights */}
   <div className="mt-7 grid w-full grid-cols-2 gap-3">
 
     <div className="rounded-2xl border border-[#ddc5a5] bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-5">
+
       <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-[#f5e8d6] text-2xl text-[#995b30]">
         ✨
       </div>
-      <h3 className="text-sm font-extrabold text-[#382015] sm:text-base">
-        Perfect Pleats
+
+      <h3 className="font-serif text-sm font-bold text-[#382015] sm:text-lg">
+        Beautiful Pleats
       </h3>
-      <p className="mt-1 text-xs font-medium leading-5 text-[#594438]">
-        Beautifully arranged saree pleats.
+
+      <p className="mt-1 text-xs font-medium leading-5 text-[#594438] sm:text-sm">
+        Neat, graceful and perfectly arranged.
       </p>
+
     </div>
 
     <div className="rounded-2xl border border-[#ddc5a5] bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-5">
+
       <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-[#f5e8d6] text-2xl text-[#995b30]">
         ♡
       </div>
-      <h3 className="text-sm font-extrabold text-[#382015] sm:text-base">
-        Easy Draping
+
+      <h3 className="font-serif text-sm font-bold text-[#382015] sm:text-lg">
+        Effortless Draping
       </h3>
-      <p className="mt-1 text-xs font-medium leading-5 text-[#594438]">
-        Hassle-free and comfortable.
+
+      <p className="mt-1 text-xs font-medium leading-5 text-[#594438] sm:text-sm">
+        Ready to drape, easy to wear.
       </p>
+
     </div>
 
   </div>
@@ -166,12 +190,14 @@ const LandingPage = () => {
   {/* Tagline */}
   <div className="mt-7 flex items-center gap-3">
     <span className="text-2xl text-[#a66c38]">❋</span>
+
     <p className="font-serif text-base font-bold italic text-[#60351f] sm:text-lg">
       Saree Draping Made Easy With Us
     </p>
   </div>
 
 </div>
+
 
 
         </div>
