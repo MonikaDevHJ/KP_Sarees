@@ -2,6 +2,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Navbar from "./component/Navbar";
+import Footer from "./component/Footer";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -15,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "KP Sarees",
+  title: "KP Saree Studio | Saree Pre-Pleating & Draping",
   description: "Saree Draping Made Easy With Us",
 };
 
@@ -32,7 +33,11 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col">
         <Navbar />
 
-        {children}
+        <main className="flex-1">
+          {children}
+        </main>
+
+        <Footer />
       </body>
     </html>
   );

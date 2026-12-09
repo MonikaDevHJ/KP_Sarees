@@ -1,12 +1,15 @@
 import About from "./component/About"
 import Services from "./component/Services"
+import Contact from "./component/Contact";
+import Reviews from "./component/Reviews"
 
 export default function Home() {
   return (
    <div>
     <About/>
     <Services/>
-    <p>KP_Sarre </p>
+    <Contact/>
+    <Reviews/>
    </div>
   );
 }
