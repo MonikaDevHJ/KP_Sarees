@@ -13,8 +13,8 @@ import padmasanasingleborder from "../../public/padmasanasingleborder.png";
 import padmasanadoubleborder from "../../public/padmasanadoubleborder.png";
 import darbar from "../../public/darbar.png";
 import maduvanagittistyle from "../../public/maduvanagittistyle.png";
-import sareerolling from "../../public/sareerolling.png";
 import mobilenumerology from "../../public/mobilenumerology.png";
+import Rooled from "../../public/Rooled.png"
 
 import {
   Sparkles,
@@ -124,7 +124,7 @@ const services: Service[] = [
       "Keep your sarees neat, organised and easy to store with our careful saree rolling service. Enjoy a beautiful traditional presentation.",
     icon: ScrollText,
     tag: "Neat Organisation",
-    image: sareerolling,
+    image: Rooled,
   },
   {
     number: "06",

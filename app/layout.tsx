@@ -4,7 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Navbar from "./component/Navbar";
 import Footer from "./component/Footer";
 import "./globals.css";
-
+import WhatsAppButton from "./component/WhatsAppButton";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -38,6 +38,7 @@ export default function RootLayout({
         </main>
 
         <Footer />
+        <WhatsAppButton/>
       </body>
     </html>
   );

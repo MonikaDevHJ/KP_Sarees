@@ -11,10 +11,15 @@ import {
   Sparkles,
 } from "lucide-react";
 
+import { FaInstagram } from "react-icons/fa";
+
 const Footer = () => {
   const phoneNumber = "919880765274";
 
   const whatsappUrl = `https://wa.me/${phoneNumber}`;
+
+  const instagramUrl =
+    "https://www.instagram.com/sareeboxfolding_vijaynagar?jplx=MThlMzEyNGtpdWJtZw==";
 
   const address =
     "Flat No. 301, XGGH+F4P, Amarajyothi Nagar, Nagarbhavi, Bengaluru, Karnataka 560079";
@@ -39,7 +44,6 @@ const Footer = () => {
   return (
     <footer className="bg-[#650D26] text-[#FFF8ED]">
       <div className="mx-auto max-w-7xl px-6 pb-10 pt-16 md:px-10 lg:px-8">
-
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
 
           {/* Brand */}
@@ -58,29 +62,35 @@ const Footer = () => {
               traditional styling with us.
             </p>
 
+            {/* Social Media */}
             <div className="mt-6 flex items-center gap-3">
 
+              {/* Instagram */}
               <a
-                href="https://www.instagram.com/"
+                href={instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#D9AD55]/50 text-[#E9C879] transition hover:bg-[#D9AD55] hover:text-[#650D26]"
+                aria-label="Visit KP Saree Studio on Instagram"
+                className="flex h-11 w-11 items-center justify-center rounded-full border border-[#D9AD55]/50 text-[#E9C879] transition hover:bg-[#D9AD55] hover:text-[#650D26]"
               >
-                <span className="text-lg font-semibold">IG</span>
+                <FaInstagram size={19} />
               </a>
 
+              {/* WhatsApp */}
               <a
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="WhatsApp"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#D9AD55]/50 text-[#E9C879] transition hover:bg-[#D9AD55] hover:text-[#650D26]"
+                aria-label="Chat with us on WhatsApp"
+                className="flex h-11 w-11 items-center justify-center rounded-full border border-[#D9AD55]/50 text-[#E9C879] transition hover:bg-[#D9AD55] hover:text-[#650D26]"
               >
-                <MessageCircle size={18} />
+                <MessageCircle size={19} />
               </a>
-
             </div>
+
+            <p className="mt-3 text-xs text-[#E9C879]/80">
+              Follow us on Instagram
+            </p>
           </div>
 
           {/* Quick Links */}
@@ -131,6 +141,7 @@ const Footer = () => {
 
             <div className="space-y-5 text-sm text-[#F5E5D5]">
 
+              {/* Phone */}
               <a
                 href={`tel:+${phoneNumber}`}
                 className="flex items-start gap-3 transition hover:text-[#E9C879]"
@@ -148,6 +159,7 @@ const Footer = () => {
                 </span>
               </a>
 
+              {/* Address */}
               <div className="flex items-start gap-3">
                 <MapPin
                   size={19}
@@ -162,6 +174,7 @@ const Footer = () => {
                 </span>
               </div>
 
+              {/* WhatsApp Button */}
               <a
                 href={whatsappUrl}
                 target="_blank"
@@ -172,10 +185,8 @@ const Footer = () => {
                 Enquire on WhatsApp
                 <ArrowUpRight size={16} />
               </a>
-
             </div>
           </div>
-
         </div>
 
         {/* Decorative Divider */}
@@ -189,7 +200,6 @@ const Footer = () => {
 
         {/* Bottom Footer */}
         <div className="flex flex-col items-center justify-between gap-4 text-center sm:flex-row sm:text-left">
-
           <p className="text-sm text-[#F5E5D5]/80">
             © 2026 KP Saree Studio. All rights reserved.
           </p>
@@ -197,9 +207,7 @@ const Footer = () => {
           <p className="font-serif text-base italic text-[#E9C879]">
             Your Saree, Our Perfect Finish!
           </p>
-
         </div>
-
       </div>
     </footer>
   );
